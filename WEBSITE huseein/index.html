@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loving Homes - Pet Care</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="main-header">
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">Loving Homes</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+
+        <div class="cart">
+            <a href="#" id="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cart-count">0</span>
+            </a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to Loving Homes</h1>
+    <p>Your pet’s favorite place away from home! We provide top-quality pet care, grooming, boarding, and luxurious facilities.</p>
+    <button onclick="learnMore()">Learn More</button>
+</section>
+
+<section class="packages-section">
+    <h1>Packages Offered</h1>
+    <p>Choose a care plan that suits your pet’s needs. Whether for a day or a long-term stay, we provide comfort, care, and fun.</p>
+
+    <div class="packages-grid">
+
+        <div class="package-card">
+            <h2>Premium Package</h2>
+            <p>Price: 15,000 $HKD</p>
+            <ul>
+                <li>4 walks/activities per day</li>
+                <li>Private grass area</li>
+                <li>Daily updates/photos</li>
+                <li>Treats</li>
+            </ul>
+            <button class="Book-Now">Book-Now</button>
+        </div>
+
+        <div class="package-card">
+            <h2>Classic Package</h2>
+            <p>Price: 8,000 $HKD</p>
+            <ul>
+                <li>3 walks/activities per day</li>
+                <li>Indoor play barn</li>
+                <li>Zen zone</li>
+                <li>Grooming session</li>
+            </ul>
+            <button class="Book-Now">Book-Now</button>
+        </div>
+
+        <div class="package-card">
+            <h2>Day Package</h2>
+            <p>Price: 4,000 $HKD</p>
+            <ul>
+                <li>2 walks/activities per day</li>
+                <li>External play area</li>
+                <li>Agility track</li>
+                <li>Sand digging pit</li>
+            </ul>
+            <button class="Book-Now">Book-Now</button>
+        </div>
+
+        <div class="package-card">
+            <h2>Custom Package</h2>
+            <p>Price: Depends on customer needs</p>
+            <p>Design your own experience for your pet! Longer stays, extra activities, special diets, or unique pampering sessions.</p>
+            <button class="Book-Now">Book-Now</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- Cart Modal -->
+<div id="cart-modal" class="cart-modal">
+    <div class="cart-content">
+        <span class="close-btn">&times;</span>
+        <h2>Your Cart</h2>
+        <ul id="cart-items">
+            <li>Nothing in cart</li>
+        </ul>
+    </div>
+</div>
+
+<footer class="bottom-contact-bar">
+    <p>
+        +852 1796 3065 | lovinghomes@gmail.com | 88 Happy Valley Road, Hong Kong | Mon – Sun, 8:00 AM – 8:00 PM
+    </p>
+    <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

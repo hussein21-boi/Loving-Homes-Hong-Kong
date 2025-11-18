@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Loving Homes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">Loving Homes</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="checkout-section">
+    <h2>Checkout</h2>
+    <p>Please review your selected package(s) and enter your contact details.</p>
+
+    <div class="checkout-cart">
+        <ul id="checkout-items">
+            <li>Loading selected packages...</li>
+        </ul>
+    </div>
+
+    <div class="contact-info">
+        <label for="user-email">Email:</label>
+        <input type="email" id="user-email" placeholder="Enter your email" required>
+
+        <label for="user-phone">Phone Number:</label>
+        <input type="tel" id="user-phone" placeholder="Enter your phone number" required>
+    </div>
+
+    <button id="pay-btn" class="purchase-btn">Confirm Booking</button>
+</section>
+
+<footer class="bottom-contact-bar">
+    <p>
+         +852 1796 3065 |  lovinghomes@gmail.com |  88 Happy Valley Road, Hong Kong | Mon – Sun, 8:00 AM – 8:00 PM
+    </p>
+    <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+</footer>
+
+<script src="checkout.js"></script>
+</body>
+</html>
